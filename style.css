@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+    background-color: rgb(172, 171, 171);
+    width: 100%;
+    height: 500px;
+}
+
+.head {
+    height: 200px;
+    width: 100%;
+    color: white;
+    background-color: red;
+    clip-path: ellipse(110% 100% at 110% 0%);
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    text-align: center;
+    padding: 50px;
+
+}
+
+.card1 {
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    width: 200px;
+    box-shadow: 2px 5px 5px gray;
+    border-radius: 12px;
+    height: 350px;
+}
+
+
+.card2 {
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    width: 200px;
+    height: 350px;
+    box-shadow: 2px 5px 5px gray;
+    border-radius: 12px;
+}
+
+.card3 {
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    width: 200px;
+    height: 350px;
+    box-shadow: 2px 5px 5px gray;
+    border-radius: 12px;
+}
+
+.card4 {
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    width: 200px;
+    height: 370px;
+    box-shadow: 2px 5px 5px gray;
+    border-radius: 12px;
+}
+.card2 .head {
+    background-color: rgb(210, 12, 170);
+}
+
+.card3 .head {
+    background-color: rgb(19, 12, 210);
+}
+
+.card4 .head {
+    background-color: rgb(12, 210, 32);
+}
+
+.content {
+    padding: 20px;
+
+}
+.content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+button {
+    border: none;
+    border-radius: 30px;
+    padding: 7px;
+    width: 100px;
+    margin-left: 25px;
+    color: white;
+}
+
+.btn1 {
+    background-image: linear-gradient(rgb(185, 17, 17), red, rgb(185, 17, 17));
+}
+
+.btn2 {
+    background-image: linear-gradient(rgb(168, 9, 136), rgb(210, 12, 170), rgb(92, 7, 75));
+}
+
+.btn3 {
+    background-image: linear-gradient(rgb(4, 4, 119), rgb(19, 12, 210), rgb(4, 4, 119));
+}
+
+.btn4 {
+    background-image: linear-gradient(rgb(4, 93, 7), rgb(12, 210, 32), rgb(4, 104, 34));
+}
